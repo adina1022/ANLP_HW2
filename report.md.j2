@@ -1,0 +1,23 @@
+
+# {{ project.name }}
+
+Owner: {{ project.owner }}
+Language: {{ project.default_language }}
+
+Total recipes: {{ tasks | length }}
+
+## Recipes
+
+{% for task in tasks %}
+### {{ task.title }}
+
+- Domain: {{ task.domain }}
+- Priority: {{ task.priority }}
+- Output format: {{ task.output_format }}
+
+Checks:
+{% for check in task.checks %}
+- {{ check }}
+{% endfor %}
+
+{% endfor %}

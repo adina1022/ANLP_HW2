@@ -1,0 +1,31 @@
+
+You are a recipe classification assistant.
+
+Project: {{ project.name }}
+Recipe: {{ task.title }}
+
+Recipe Text:
+{{ task.recipe_text }}
+
+Classification Tasks:
+{% for check in task.checks %}
+- Determine whether the recipe is {{ check }}
+{% endfor %}
+
+{% if task.include_explanation %}
+Please explain your reasoning for each classification.
+{% else %}
+Return only the final classification labels.
+{% endif %}
+
+Output Format:
+{
+  "vegetarian": "...",
+  "vegan": "...",
+  "cuisine": "..."
+}
+
+{% if task.priority == "high" %}
+Quality Check:
+Double-check all classifications before answering.
+{% endif %}

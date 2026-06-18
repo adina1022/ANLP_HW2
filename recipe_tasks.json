@@ -1,0 +1,54 @@
+{
+  "project": {
+    "name": "Recipe Classification Prompt Pack",
+    "owner": "Adina Pham",
+    "default_language": "English"
+  },
+  "tasks": [
+    {
+      "id": "R1",
+      "title": "Pasta Primavera",
+      "domain": "recipe classification",
+      "recipe_text": "Cook pasta. Add tomatoes, zucchini, garlic, olive oil and basil.",
+      "output_format": "json",
+      "requires_citations": false,
+      "priority": "medium",
+      "checks": [
+        "vegetarian",
+        "vegan",
+        "cuisine"
+      ],
+      "include_explanation": true
+    },
+    {
+      "id": "R2",
+      "title": "Chicken Curry",
+      "domain": "recipe classification",
+      "recipe_text": "Cook chicken with curry paste, coconut milk, onions and rice.",
+      "output_format": "json",
+      "requires_citations": false,
+      "priority": "high",
+      "checks": [
+        "vegetarian",
+        "vegan",
+        "cuisine"
+      ],
+      "include_explanation": false
+    },
+    {
+      "id": "R3",
+      "title": "Vegetable Sushi",
+      "domain": "recipe classification",
+      "recipe_text": "Fill sushi rolls with rice, cucumber, avocado, seaweed and sesame seeds.",
+      "output_format": "json",
+      "requires_citations": false,
+      "priority": "medium",
+      "checks": [
+        "vegetarian",
+        "vegan",
+        "cuisine"
+      ],
+      "include_explanation": true
+    }
+  ]
+}
